@@ -1,0 +1,16 @@
+# ESP-IDF generated files
+firmware/build/
+firmware/managed_components/
+firmware/dependencies.lock
+firmware/sdkconfig
+firmware/sdkconfig.old
+
+# Local card and student data must never be committed
+data/
+*.csv
+
+# Local tooling
+.venv/
+__pycache__/
+.idea/
+.vscode/
