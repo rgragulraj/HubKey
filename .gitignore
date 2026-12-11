@@ -4,6 +4,11 @@ firmware/managed_components/
 firmware/dependencies.lock
 firmware/sdkconfig
 firmware/sdkconfig.old
+firmware/tests/blink/build/
+firmware/tests/blink/managed_components/
+firmware/tests/blink/dependencies.lock
+firmware/tests/blink/sdkconfig
+firmware/tests/blink/sdkconfig.old
 
 # Local card and student data must never be committed
 data/
